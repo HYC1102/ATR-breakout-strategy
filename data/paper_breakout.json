@@ -1117,8 +1117,49 @@
     {
       "date": "2026-11-27",
       "value": 7755.18
+    },
+    {
+      "date": "2026-11-30",
+      "value": 7755.18
     }
   ],
-  "pending": [],
-  "last_close": "2026-11-27"
+  "pending": [
+    {
+      "side": "BUY",
+      "ticker": "INSM",
+      "price_hint": 170.55,
+      "shares_hint": 9.094,
+      "value_hint": 1551.04,
+      "cost_hint": 0.0,
+      "momentum": 100.0
+    },
+    {
+      "side": "BUY",
+      "ticker": "ZS",
+      "price_hint": 260.46,
+      "shares_hint": 5.955,
+      "value_hint": 1551.04,
+      "cost_hint": 0.0,
+      "momentum": 75.0
+    },
+    {
+      "side": "BUY",
+      "ticker": "DIS",
+      "price_hint": 128.59,
+      "shares_hint": 12.062,
+      "value_hint": 1551.04,
+      "cost_hint": 0.0,
+      "momentum": 50.0
+    },
+    {
+      "side": "BUY",
+      "ticker": "PANW",
+      "price_hint": 403.96,
+      "shares_hint": 3.333,
+      "value_hint": 1346.32,
+      "cost_hint": 0.0,
+      "momentum": 25.0
+    }
+  ],
+  "last_close": "2026-11-30"
 }
