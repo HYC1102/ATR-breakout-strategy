@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 5999.424632019657,
+  "cash": 0.0,
   "positions": {
     "WBD": {
       "shares": 56.72865468685629,
@@ -9,6 +9,34 @@
       "entry_date": "2026-09-30",
       "hi": 30.95,
       "last_px": 30.95
+    },
+    "INSM": {
+      "shares": 9.092181833141286,
+      "entry": 170.59,
+      "entry_date": "2026-12-01",
+      "hi": 171.1199951171875,
+      "last_px": 171.1199951171875
+    },
+    "ZS": {
+      "shares": 6.082729906724075,
+      "entry": 254.99,
+      "entry_date": "2026-12-01",
+      "hi": 257.89,
+      "last_px": 255.80999755859375
+    },
+    "DIS": {
+      "shares": 12.114623907799515,
+      "entry": 128.03,
+      "entry_date": "2026-12-01",
+      "hi": 130.98,
+      "last_px": 130.2100067138672
+    },
+    "PANW": {
+      "shares": 3.413067827594539,
+      "entry": 394.46,
+      "entry_date": "2026-12-01",
+      "hi": 397.57,
+      "last_px": 397.32000732421875
     }
   },
   "trades": [
@@ -791,6 +819,54 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-01",
+      "side": "BUY",
+      "ticker": "INSM",
+      "shares": 9.092,
+      "price": 170.59,
+      "value": 1551.04,
+      "reason": "breakout",
+      "momentum": 100.0,
+      "sentiment": null,
+      "combined": null
+    },
+    {
+      "date": "2026-12-01",
+      "side": "BUY",
+      "ticker": "ZS",
+      "shares": 6.083,
+      "price": 254.99,
+      "value": 1551.04,
+      "reason": "breakout",
+      "momentum": 75.0,
+      "sentiment": null,
+      "combined": null
+    },
+    {
+      "date": "2026-12-01",
+      "side": "BUY",
+      "ticker": "DIS",
+      "shares": 12.115,
+      "price": 128.03,
+      "value": 1551.04,
+      "reason": "breakout",
+      "momentum": 50.0,
+      "sentiment": null,
+      "combined": null
+    },
+    {
+      "date": "2026-12-01",
+      "side": "BUY",
+      "ticker": "PANW",
+      "shares": 3.413,
+      "price": 394.46,
+      "value": 1346.32,
+      "reason": "breakout",
+      "momentum": 25.0,
+      "sentiment": null,
+      "combined": null
     }
   ],
   "equity": [
@@ -1121,45 +1197,16 @@
     {
       "date": "2026-11-30",
       "value": 7755.18
+    },
+    {
+      "date": "2026-12-01",
+      "value": 7821.9
+    },
+    {
+      "date": "2026-12-02",
+      "value": 7801.15
     }
   ],
-  "pending": [
-    {
-      "side": "BUY",
-      "ticker": "INSM",
-      "price_hint": 170.55,
-      "shares_hint": 9.094,
-      "value_hint": 1551.04,
-      "cost_hint": 0.0,
-      "momentum": 100.0
-    },
-    {
-      "side": "BUY",
-      "ticker": "ZS",
-      "price_hint": 260.46,
-      "shares_hint": 5.955,
-      "value_hint": 1551.04,
-      "cost_hint": 0.0,
-      "momentum": 75.0
-    },
-    {
-      "side": "BUY",
-      "ticker": "DIS",
-      "price_hint": 128.59,
-      "shares_hint": 12.062,
-      "value_hint": 1551.04,
-      "cost_hint": 0.0,
-      "momentum": 50.0
-    },
-    {
-      "side": "BUY",
-      "ticker": "PANW",
-      "price_hint": 403.96,
-      "shares_hint": 3.333,
-      "value_hint": 1346.32,
-      "cost_hint": 0.0,
-      "momentum": 25.0
-    }
-  ],
-  "last_close": "2026-11-30"
+  "pending": [],
+  "last_close": "2026-12-02"
 }

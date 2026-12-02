@@ -64,3 +64,7 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-11-20,SELL,SPOT,2.694,584.16,1573.82,10-day low,,,
 2026-11-20,SELL,MCK,1.462,1076.72,1573.95,1.5-ATR trail,,,
 2026-11-23,SELL,APP,3.882,379.24,1472.28,1.5-ATR trail,,,
+2026-12-01,BUY,INSM,9.092,170.59,1551.04,breakout,100.0,,
+2026-12-01,BUY,ZS,6.083,254.99,1551.04,breakout,75.0,,
+2026-12-01,BUY,DIS,12.115,128.03,1551.04,breakout,50.0,,
+2026-12-01,BUY,PANW,3.413,394.46,1346.32,breakout,25.0,,
