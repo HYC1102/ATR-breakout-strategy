@@ -8,7 +8,7 @@
       "entry": 49.53,
       "entry_date": "2026-11-04",
       "hi": 53.43000030517578,
-      "last_px": 52.70000076293945
+      "last_px": 52.4900016784668
     }
   },
   "trades": [
@@ -840,9 +840,35 @@
     {
       "date": "2026-12-02",
       "value": 9254.78
+    },
+    {
+      "date": "2026-12-03",
+      "value": 9217.9
     }
   ],
-  "pending": [],
-  "target": {},
-  "last_close": "2026-12-02"
+  "pending": [
+    {
+      "side": "SELL",
+      "ticker": "INDA",
+      "price_hint": 52.49,
+      "shares_hint": 175.613,
+      "value_hint": 9217.9,
+      "target_weight": 0.0,
+      "reason": "exit \u2014 1.5-ATR trail"
+    },
+    {
+      "side": "BUY",
+      "ticker": "CIBR",
+      "price_hint": 110.74,
+      "shares_hint": 83.239,
+      "value_hint": 9217.9,
+      "target_weight": 100.0,
+      "reason": "breakout",
+      "momentum": 50.0
+    }
+  ],
+  "target": {
+    "CIBR": 1.0
+  },
+  "last_close": "2026-12-03"
 }
