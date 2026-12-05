@@ -62,3 +62,5 @@ date,side,ticker,shares,price,value,reason
 2026-11-18,BUY,XLP,25.068,90.82,2276.72,rebalance
 2026-11-20,BUY,INDA,86.538,52.95,4582.19,rebalance
 2026-11-20,SELL,XLP,50.393,90.93,4582.19,exit
+2026-12-04,BUY,CIBR,41.762,110.72,4623.88,breakout
+2026-12-04,SELL,INDA,87.806,52.66,4623.88,rebalance
