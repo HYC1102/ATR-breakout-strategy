@@ -15,28 +15,28 @@
       "entry": 170.59,
       "entry_date": "2026-12-01",
       "hi": 171.1199951171875,
-      "last_px": 170.5
+      "last_px": 170.51
     },
     "ZS": {
       "shares": 6.082729906724075,
       "entry": 254.99,
       "entry_date": "2026-12-01",
       "hi": 302.75,
-      "last_px": 296.94
+      "last_px": 273.85
     },
     "DIS": {
       "shares": 12.114623907799515,
       "entry": 128.03,
       "entry_date": "2026-12-01",
-      "hi": 130.98,
-      "last_px": 130.03
+      "hi": 132.94,
+      "last_px": 132.94
     },
     "PANW": {
       "shares": 3.413067827594539,
       "entry": 394.46,
       "entry_date": "2026-12-01",
       "hi": 466.61,
-      "last_px": 466.61
+      "last_px": 455.14
     }
   },
   "trades": [
@@ -1213,8 +1213,18 @@
     {
       "date": "2026-12-04",
       "value": 8280.01
+    },
+    {
+      "date": "2026-12-07",
+      "value": 8135.76
     }
   ],
-  "pending": [],
-  "last_close": "2026-12-04"
+  "pending": [
+    {
+      "side": "SELL",
+      "ticker": "ZS",
+      "reason": "1.5-ATR trail"
+    }
+  ],
+  "last_close": "2026-12-07"
 }
