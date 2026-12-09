@@ -68,3 +68,4 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-12-01,BUY,ZS,6.083,254.99,1551.04,breakout,75.0,,
 2026-12-01,BUY,DIS,12.115,128.03,1551.04,breakout,50.0,,
 2026-12-01,BUY,PANW,3.413,394.46,1346.32,breakout,25.0,,
+2026-12-08,SELL,ZS,6.083,275.0,1672.75,1.5-ATR trail,,,
