@@ -15,21 +15,21 @@
       "entry": 170.59,
       "entry_date": "2026-12-01",
       "hi": 171.1199951171875,
-      "last_px": 170.4
+      "last_px": 170.09
     },
     "DIS": {
       "shares": 12.114623907799515,
       "entry": 128.03,
       "entry_date": "2026-12-01",
       "hi": 133.17,
-      "last_px": 132.41
+      "last_px": 131.7
     },
     "PANW": {
       "shares": 3.413067827594539,
       "entry": 394.46,
       "entry_date": "2026-12-01",
       "hi": 471.11,
-      "last_px": 439.12
+      "last_px": 439.82
     }
   },
   "trades": [
@@ -1234,8 +1234,18 @@
     {
       "date": "2026-12-10",
       "value": 8080.65
+    },
+    {
+      "date": "2026-12-11",
+      "value": 8071.62
     }
   ],
-  "pending": [],
-  "last_close": "2026-12-10"
+  "pending": [
+    {
+      "side": "SELL",
+      "ticker": "INSM",
+      "reason": "10-day low"
+    }
+  ],
+  "last_close": "2026-12-11"
 }

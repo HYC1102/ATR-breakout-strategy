@@ -1,21 +1,14 @@
 {
   "start_date": "2026-09-01",
   "capital": 10000.0,
-  "cash": 0.0,
+  "cash": -9.094947017729282e-13,
   "positions": {
-    "INDA": {
-      "shares": 87.80627498229039,
-      "entry": 49.53,
-      "entry_date": "2026-11-04",
-      "hi": 53.43000030517578,
-      "last_px": 52.45000076293945
-    },
     "CIBR": {
-      "shares": 41.761907299407035,
+      "shares": 85.78094923320539,
       "entry": 110.72,
       "entry_date": "2026-12-04",
       "hi": 112.54000091552734,
-      "last_px": 106.20999908447266
+      "last_px": 106.08000183105469
     }
   },
   "trades": [
@@ -603,6 +596,24 @@
       "price": 52.66,
       "value": 4623.88,
       "reason": "rebalance"
+    },
+    {
+      "date": "2026-12-11",
+      "side": "BUY",
+      "ticker": "CIBR",
+      "shares": 44.019,
+      "price": 106.06,
+      "value": 4668.66,
+      "reason": "rebalance"
+    },
+    {
+      "date": "2026-12-11",
+      "side": "SELL",
+      "ticker": "INDA",
+      "shares": 87.806,
+      "price": 53.17,
+      "value": 4668.66,
+      "reason": "exit"
     }
   ],
   "equity": [
@@ -889,30 +900,34 @@
     {
       "date": "2026-12-10",
       "value": 9040.97
+    },
+    {
+      "date": "2026-12-11",
+      "value": 9099.64
     }
   ],
   "pending": [
     {
       "side": "SELL",
-      "ticker": "INDA",
-      "price_hint": 52.45,
-      "shares_hint": 87.806,
-      "value_hint": 4605.44,
+      "ticker": "CIBR",
+      "price_hint": 106.08,
+      "shares_hint": 85.781,
+      "value_hint": 9099.64,
       "target_weight": 0.0,
       "reason": "exit \u2014 1.5-ATR trail"
     },
     {
       "side": "BUY",
-      "ticker": "CIBR",
-      "price_hint": 106.21,
-      "shares_hint": 43.362,
-      "value_hint": 4605.44,
+      "ticker": "VT",
+      "price_hint": 146.11,
+      "shares_hint": 62.279,
+      "value_hint": 9099.64,
       "target_weight": 100.0,
-      "reason": "rebalance to equal weight"
+      "reason": "default holding (nothing breaking out)"
     }
   ],
   "target": {
-    "CIBR": 1.0
+    "VT": 1.0
   },
-  "last_close": "2026-12-10"
+  "last_close": "2026-12-11"
 }
