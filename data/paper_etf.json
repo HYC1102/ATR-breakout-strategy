@@ -1,14 +1,14 @@
 {
   "start_date": "2026-09-01",
   "capital": 10000.0,
-  "cash": -9.094947017729282e-13,
+  "cash": 0.0,
   "positions": {
-    "CIBR": {
-      "shares": 85.78094923320539,
-      "entry": 110.72,
-      "entry_date": "2026-12-04",
-      "hi": 112.54000091552734,
-      "last_px": 106.08000183105469
+    "VT": {
+      "shares": 62.0033078532255,
+      "entry": 146.56,
+      "entry_date": "2026-12-14",
+      "hi": 144.64999389648438,
+      "last_px": 143.96499633789062
     }
   },
   "trades": [
@@ -614,6 +614,24 @@
       "price": 53.17,
       "value": 4668.66,
       "reason": "exit"
+    },
+    {
+      "date": "2026-12-14",
+      "side": "SELL",
+      "ticker": "CIBR",
+      "shares": 85.781,
+      "price": 105.93,
+      "value": 9087.2,
+      "reason": "exit"
+    },
+    {
+      "date": "2026-12-14",
+      "side": "BUY",
+      "ticker": "VT",
+      "shares": 62.003,
+      "price": 146.56,
+      "value": 9087.2,
+      "reason": "default holding"
     }
   ],
   "equity": [
@@ -904,30 +922,17 @@
     {
       "date": "2026-12-11",
       "value": 9099.64
-    }
-  ],
-  "pending": [
-    {
-      "side": "SELL",
-      "ticker": "CIBR",
-      "price_hint": 106.08,
-      "shares_hint": 85.781,
-      "value_hint": 9099.64,
-      "target_weight": 0.0,
-      "reason": "exit \u2014 1.5-ATR trail"
     },
     {
-      "side": "BUY",
-      "ticker": "VT",
-      "price_hint": 146.11,
-      "shares_hint": 62.279,
-      "value_hint": 9099.64,
-      "target_weight": 100.0,
-      "reason": "default holding (nothing breaking out)"
+      "date": "2026-12-14",
+      "value": 8968.78
+    },
+    {
+      "date": "2026-12-15",
+      "value": 8926.31
     }
   ],
-  "target": {
-    "VT": 1.0
-  },
-  "last_close": "2026-12-11"
+  "pending": [],
+  "target": {},
+  "last_close": "2026-12-15"
 }

@@ -66,3 +66,5 @@ date,side,ticker,shares,price,value,reason
 2026-12-04,SELL,INDA,87.806,52.66,4623.88,rebalance
 2026-12-11,BUY,CIBR,44.019,106.06,4668.66,rebalance
 2026-12-11,SELL,INDA,87.806,53.17,4668.66,exit
+2026-12-14,SELL,CIBR,85.781,105.93,9087.2,exit
+2026-12-14,BUY,VT,62.003,146.56,9087.2,default holding

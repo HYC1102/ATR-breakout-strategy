@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 1672.7507243491207,
+  "cash": 4708.814041490043,
   "positions": {
     "WBD": {
       "shares": 56.72865468685629,
@@ -10,26 +10,12 @@
       "hi": 30.95,
       "last_px": 30.95
     },
-    "INSM": {
-      "shares": 9.092181833141286,
-      "entry": 170.59,
-      "entry_date": "2026-12-01",
-      "hi": 171.1199951171875,
-      "last_px": 170.09
-    },
     "DIS": {
       "shares": 12.114623907799515,
       "entry": 128.03,
       "entry_date": "2026-12-01",
       "hi": 133.17,
-      "last_px": 131.7
-    },
-    "PANW": {
-      "shares": 3.413067827594539,
-      "entry": 394.46,
-      "entry_date": "2026-12-01",
-      "hi": 471.11,
-      "last_px": 439.82
+      "last_px": 131.8300018310547
     }
   },
   "trades": [
@@ -872,6 +858,30 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-14",
+      "side": "SELL",
+      "ticker": "INSM",
+      "shares": 9.092,
+      "price": 170.35,
+      "value": 1548.85,
+      "reason": "10-day low",
+      "momentum": "",
+      "sentiment": "",
+      "combined": ""
+    },
+    {
+      "date": "2026-12-15",
+      "side": "SELL",
+      "ticker": "PANW",
+      "shares": 3.413,
+      "price": 435.74,
+      "value": 1487.21,
+      "reason": "1.5-ATR trail",
+      "momentum": "",
+      "sentiment": "",
+      "combined": ""
     }
   ],
   "equity": [
@@ -1238,14 +1248,16 @@
     {
       "date": "2026-12-11",
       "value": 8071.62
-    }
-  ],
-  "pending": [
+    },
     {
-      "side": "SELL",
-      "ticker": "INSM",
-      "reason": "10-day low"
+      "date": "2026-12-14",
+      "value": 8047.09
+    },
+    {
+      "date": "2026-12-15",
+      "value": 8061.64
     }
   ],
-  "last_close": "2026-12-11"
+  "pending": [],
+  "last_close": "2026-12-15"
 }
