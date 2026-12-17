@@ -1258,6 +1258,12 @@
       "value": 8061.64
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "side": "SELL",
+      "ticker": "DIS",
+      "reason": "1.5-ATR trail"
+    }
+  ],
   "last_close": "2026-12-15"
 }
