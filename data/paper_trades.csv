@@ -71,3 +71,4 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-12-08,SELL,ZS,6.083,275.0,1672.75,1.5-ATR trail,,,
 2026-12-14,SELL,INSM,9.092,170.35,1548.85,10-day low,,,
 2026-12-15,SELL,PANW,3.413,435.74,1487.21,1.5-ATR trail,,,
+2026-12-16,SELL,DIS,12.115,126.66,1534.44,1.5-ATR trail,,,
