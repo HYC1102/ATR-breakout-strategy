@@ -1281,8 +1281,40 @@
     {
       "date": "2026-12-22",
       "value": 7999.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 7999.0
     }
   ],
-  "pending": [],
-  "last_close": "2026-12-22"
+  "pending": [
+    {
+      "side": "BUY",
+      "ticker": "MOD",
+      "price_hint": 253.65,
+      "shares_hint": 6.307,
+      "value_hint": 1599.8,
+      "cost_hint": 0.0,
+      "momentum": 100.0
+    },
+    {
+      "side": "BUY",
+      "ticker": "CSCO",
+      "price_hint": 131.09,
+      "shares_hint": 12.204,
+      "value_hint": 1599.8,
+      "cost_hint": 0.0,
+      "momentum": 66.7
+    },
+    {
+      "side": "BUY",
+      "ticker": "FTNT",
+      "price_hint": 199.41,
+      "shares_hint": 8.023,
+      "value_hint": 1599.8,
+      "cost_hint": 0.0,
+      "momentum": 33.3
+    }
+  ],
+  "last_close": "2026-12-23"
 }
