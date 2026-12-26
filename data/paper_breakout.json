@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 6243.252305651929,
+  "cash": 1443.8498047258508,
   "positions": {
     "WBD": {
       "shares": 56.72865468685629,
@@ -9,6 +9,27 @@
       "entry_date": "2026-09-30",
       "hi": 30.95,
       "last_px": 30.95
+    },
+    "MOD": {
+      "shares": 6.316333045017475,
+      "entry": 253.28,
+      "entry_date": "2026-12-24",
+      "hi": 252.48,
+      "last_px": 252.48
+    },
+    "CSCO": {
+      "shares": 12.130731222641995,
+      "entry": 131.88,
+      "entry_date": "2026-12-24",
+      "hi": 133.23,
+      "last_px": 133.23
+    },
+    "FTNT": {
+      "shares": 7.977663917231537,
+      "entry": 200.53,
+      "entry_date": "2026-12-24",
+      "hi": 202.14,
+      "last_px": 202.14
     }
   },
   "trades": [
@@ -887,6 +908,42 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "MOD",
+      "shares": 6.316,
+      "price": 253.28,
+      "value": 1599.8,
+      "reason": "breakout",
+      "momentum": 100.0,
+      "sentiment": null,
+      "combined": null
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "CSCO",
+      "shares": 12.131,
+      "price": 131.88,
+      "value": 1599.8,
+      "reason": "breakout",
+      "momentum": 66.7,
+      "sentiment": null,
+      "combined": null
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "FTNT",
+      "shares": 7.978,
+      "price": 200.53,
+      "value": 1599.8,
+      "reason": "breakout",
+      "momentum": 33.3,
+      "sentiment": null,
+      "combined": null
     }
   ],
   "equity": [
@@ -1285,36 +1342,22 @@
     {
       "date": "2026-12-23",
       "value": 7999.0
+    },
+    {
+      "date": "2026-12-24",
+      "value": 8023.13
     }
   ],
   "pending": [
     {
       "side": "BUY",
-      "ticker": "MOD",
-      "price_hint": 253.65,
-      "shares_hint": 6.307,
-      "value_hint": 1599.8,
+      "ticker": "RBLX",
+      "price_hint": 77.61,
+      "shares_hint": 18.604,
+      "value_hint": 1443.85,
       "cost_hint": 0.0,
       "momentum": 100.0
-    },
-    {
-      "side": "BUY",
-      "ticker": "CSCO",
-      "price_hint": 131.09,
-      "shares_hint": 12.204,
-      "value_hint": 1599.8,
-      "cost_hint": 0.0,
-      "momentum": 66.7
-    },
-    {
-      "side": "BUY",
-      "ticker": "FTNT",
-      "price_hint": 199.41,
-      "shares_hint": 8.023,
-      "value_hint": 1599.8,
-      "cost_hint": 0.0,
-      "momentum": 33.3
     }
   ],
-  "last_close": "2026-12-23"
+  "last_close": "2026-12-24"
 }

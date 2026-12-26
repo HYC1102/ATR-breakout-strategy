@@ -72,3 +72,6 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-12-14,SELL,INSM,9.092,170.35,1548.85,10-day low,,,
 2026-12-15,SELL,PANW,3.413,435.74,1487.21,1.5-ATR trail,,,
 2026-12-16,SELL,DIS,12.115,126.66,1534.44,1.5-ATR trail,,,
+2026-12-24,BUY,MOD,6.316,253.28,1599.8,breakout,100.0,,
+2026-12-24,BUY,CSCO,12.131,131.88,1599.8,breakout,66.7,,
+2026-12-24,BUY,FTNT,7.978,200.53,1599.8,breakout,33.3,,
